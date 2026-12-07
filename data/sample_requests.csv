@@ -1,0 +1,9 @@
+id,received_at,requester,subject,body
+REQ-001,2026-12-07T09:15,sales@example.com,Mutual NDA for prospect,Can Legal send our standard mutual NDA to a new prospect this week?
+REQ-002,2026-12-07T09:40,support@example.com,Subpoena received by email,We were served a subpoena asking for account records of a customer. What do we do?
+REQ-003,2026-12-07T10:05,user@example.org,Delete my data,"Under GDPR, please delete all personal data you hold about me."
+REQ-004,2026-12-07T10:30,procurement@example.com,Vendor MSA redline,Attached is the vendor's MSA with their redline. We need it signed by EOD - urgent.
+REQ-005,2026-12-07T11:00,finance@example.com,Certificate of good standing,Our bank is asking for a certificate of good standing for the Delaware entity.
+REQ-006,2026-12-07T11:20,marketing@example.com,Using a customer logo,Can we put a customer's logo on our website?
+REQ-007,2026-12-07T12:10,security@example.com,Police request for user info,A police department emailed asking for user information and a preservation request.
+REQ-008,2026-12-07T13:00,partnerships@example.com,NDA and DPA for partner,The partner wants an NDA first and then a DPA before sharing personal data.
