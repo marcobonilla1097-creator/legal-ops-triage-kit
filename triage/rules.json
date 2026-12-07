@@ -1,0 +1,65 @@
+{
+  "categories": [
+    {
+      "name": "legal_notice",
+      "label": "Subpoena / law-enforcement / legal notice",
+      "keywords": ["subpoena", "court order", "law enforcement", "police", "warrant", "summons", "served", "preservation request", "litigation hold"],
+      "owner": "General Counsel",
+      "priority": "P0",
+      "sla_hours": 4,
+      "escalate": true,
+      "playbook": "playbooks/legal-notice-handling.md"
+    },
+    {
+      "name": "privacy_request",
+      "label": "Data subject / privacy request",
+      "keywords": ["gdpr", "ccpa", "delete my data", "data deletion", "access request", "dsar", "personal data", "privacy request", "right to be forgotten"],
+      "owner": "Privacy Counsel",
+      "priority": "P1",
+      "sla_hours": 24,
+      "escalate": false,
+      "playbook": "playbooks/legal-request-triage.md#privacy-requests"
+    },
+    {
+      "name": "commercial_contract",
+      "label": "Commercial contract review",
+      "keywords": ["msa", "contract", "order form", "redline", "dpa", "sow", "agreement", "terms", "vendor"],
+      "owner": "Commercial Counsel",
+      "priority": "P2",
+      "sla_hours": 72,
+      "escalate": false,
+      "playbook": "playbooks/legal-request-triage.md#commercial-contracts"
+    },
+    {
+      "name": "nda",
+      "label": "NDA request",
+      "keywords": ["nda", "non-disclosure", "confidentiality agreement", "mutual nda"],
+      "owner": "Legal Operations",
+      "priority": "P3",
+      "sla_hours": 48,
+      "escalate": false,
+      "playbook": "playbooks/legal-request-triage.md#ndas"
+    },
+    {
+      "name": "corporate_records",
+      "label": "Entity / corporate records",
+      "keywords": ["board", "minutes", "entity", "certificate of good standing", "bylaws", "cap table", "director", "annual report"],
+      "owner": "Legal Operations",
+      "priority": "P3",
+      "sla_hours": 120,
+      "escalate": false,
+      "playbook": "playbooks/legal-request-triage.md#corporate-records"
+    }
+  ],
+  "default": {
+    "name": "general_question",
+    "label": "General legal question",
+    "owner": "Legal Operations",
+    "priority": "P3",
+    "sla_hours": 72,
+    "escalate": false,
+    "playbook": "playbooks/legal-request-triage.md#general-questions"
+  },
+  "urgency_keywords": ["urgent", "asap", "today", "deadline", "immediately", "eod"],
+  "priority_sla_hours": {"P0": 4, "P1": 24, "P2": 72, "P3": 120}
+}
